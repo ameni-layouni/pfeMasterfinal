@@ -72,7 +72,7 @@ name: "CI/CD — LANDOLSI TIRES"
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
     inputs:
       deploy:
